@@ -1,5 +1,3 @@
-# Scanning Best Practices
-
 We offer these suggestions for researchers conducting Internet-wide scans as guidelines for good Internet citizenship.
 
 * Coordinate closely with local network administrators to reduce risks and handle inquiries
