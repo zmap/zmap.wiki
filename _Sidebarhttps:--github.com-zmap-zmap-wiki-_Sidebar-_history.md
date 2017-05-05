@@ -10,7 +10,6 @@
     1. [[Blacklisting]]
     1. [[Rate Limiting and Sampling]]
     1. [[Sending Multiple Probes]]
-
 4. Extending ZMap
     1. [[Sample Applications]]
     1. [[Writing Modules]]
