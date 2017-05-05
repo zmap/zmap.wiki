@@ -1,5 +1,3 @@
-# Writing Probe and Output Modules
-
 ZMap can be extended to support different types of scanning through probe modules and additional types of results output through output modules. Registered probe and output modules can be listed through the command-line interface:
 
 * `--list-probe-modules` Lists installed probe modules
