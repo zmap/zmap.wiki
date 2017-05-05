@@ -3,4 +3,4 @@
 3. [[Scanning Best Practices]]
 4. Extending ZMap
     1. [[Sample Applications]]
-    1. [[Writing Probe and Output Modules]]
+    1. [[Writing Modules]]
