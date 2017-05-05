@@ -48,15 +48,15 @@ In the example above, note that line endings are `\r\n` and the end of this requ
 
 The following template fields are currently implemented:
 
-* SADDR: Source IP address in dotted-quad format
-* SADDR_N: Source IP address in network byte order
-* DADDR: Destination IP address in dotted-quad format
-* DADDR_N: Destination IP address in network byte order
-* SPORT: Source port in ascii format
-* SPORT_N: Source port in network byte order
-* DPORT: Destination port in ascii format
-* DPORT_N: Destination port in network byte order
-* RAND_BYTE: Random bytes (0-255), length specified with =(length) parameter
-* RAND_DIGIT: Random digits from 0-9, length specified with =(length) parameter
-* RAND_ALPHA: Random mixed-case letters from A-Z, length specified with =(length) parameter
-* RAND_ALPHANUM: Random mixed-case letters from A-Z and digits from 0-9, length specified with =(length) parameter
+* `SADDR`: Source IP address in dotted-quad format
+* `SADDR_N`: Source IP address in network byte order
+* `DADDR`: Destination IP address in dotted-quad format
+* `DADDR_N`: Destination IP address in network byte order
+* `SPORT`: Source port in ascii format
+* `SPORT_N`: Source port in network byte order
+* `DPORT`: Destination port in ascii format
+* `DPORT_N`: Destination port in network byte order
+* `RAND_BYTE`: Random bytes (0-255), length specified with =(length) parameter
+* `RAND_DIGIT`: Random digits from 0-9, length specified with =(length) parameter
+* `RAND_ALPHA`: Random mixed-case letters from A-Z, length specified with =(length) parameter
+* `RAND_ALPHANUM`: Random mixed-case letters from A-Z and digits from 0-9, length specified with =(length) parameter
