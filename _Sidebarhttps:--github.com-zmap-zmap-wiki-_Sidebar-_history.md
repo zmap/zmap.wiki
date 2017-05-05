@@ -1,6 +1,7 @@
 1. [[Home]]
 2. [[Getting Started with ZMap]]
 3. [[Scanning Best Practices]]
+4. [Installing ZMap](https://github.com/zmap/zmap/blob/master/INSTALL.md)
 4. Additional Information
     1. [[TCP SYN Probe Module]]
     1. [[ICMP Echo Probe Module]]
