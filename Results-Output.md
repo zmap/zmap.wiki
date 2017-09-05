@@ -36,7 +36,7 @@ timestamp-us       int: microsecond part of timestamp (e.g. microseconds since '
 To select which fields to output, any combination of the output fields can be specified as a comma-separated list using the `--output-fields=fields` or `-f` flags. Example:
 
 ```
-$ zmap -p 80 -f "response,saddr,daddr,sport,seq,ack,in_cooldown,is_repeat,timestamp" -o output.csv
+$ zmap -p 80 -f "response,saddr,daddr,sport,seq,ack,in_cooldown,is_repeat,timestamp-str" -o output.csv
 ```
 
 ## Filtering Output
@@ -64,10 +64,10 @@ Filter for packets that have classification RST and a TTL greater than 10, or fo
 
 The csv module will produce a comma-separated value file of the output fields requested. For example, the following command produces the following CSV in a file called `output.csv`.
 ```
-$ zmap -p 80 -f "response,saddr,daddr,sport,seq,ack,in_cooldown,is_repeat,timestamp" -o output.csv
+$ zmap -p 80 -f "response,saddr,daddr,sport,seq,ack,in_cooldown,is_repeat,timestamp-str" -o output.csv
 ```
 ```
-response, saddr, daddr, sport, dport, seq, ack, in_cooldown, is_repeat, timestamp
+response, saddr, daddr, sport, dport, seq, ack, in_cooldown, is_repeat, timestamp-str
 synack, 159.174.153.144, 10.0.0.9, 80, 40555, 3050964427, 3515084203, 0, 0,2013-08-15 18:55:47.681
 rst, 141.209.175.1, 10.0.0.9, 80, 40136, 0, 3272553764, 0, 0,2013-08-15 18:55:47.683
 rst, 72.36.213.231, 10.0.0.9, 80, 56642, 0, 2037447916, 0, 0,2013-08-15 18:55:47.691
