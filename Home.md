@@ -10,7 +10,7 @@ Or more concisely:
 
 ZMap can also be used to scan specific subnets or CIDR blocks. For example, to scan only 10.0.0.0/8 and 192.168.0.0/16 on TCP/80, run:
 
-    zmap -p 80 10.0.0.0/8 192.168.0.0/16
+    $ zmap -p 80 10.0.0.0/8 192.168.0.0/16
 
 If the scan started successfully, ZMap will output real-time status updates:
 
