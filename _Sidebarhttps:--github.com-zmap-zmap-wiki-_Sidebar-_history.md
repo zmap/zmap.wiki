@@ -5,7 +5,7 @@
     1. [[Rate Limiting and Sampling]]
     1. [[Blacklisting]]
     1. [[Results Output]]
-    1. [[Verbosity]]
+    1. [[Verbosity and Metadata]]
     1. [[Sending Multiple Probes]]
 4. Probe Modules 
     1. [[TCP SYN Probe Module]]
