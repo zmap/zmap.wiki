@@ -1,8 +1,8 @@
 1. [[Home]]
 3. [[Scanning Best Practices]]
 4. [Installing ZMap](https://github.com/zmap/zmap/blob/master/INSTALL.md)
-4. Additional Information
-    1. [[Sampling and Rate Limiting]]
+4. Global Options
+    1. [[Rate Limiting and Sampling]]
     1. [[Blacklisting]]
     1. [[Results Output]]
     1. [[Verbosity]]
