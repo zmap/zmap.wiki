@@ -3,12 +3,15 @@ ZMap is a network scanner designed to perform comprehensive scans of the IPv4 ad
 By default, ZMap will perform a TCP SYN scan on the specified port at the maximum rate possible. A more conservative configuration that will scan 10,000 random addresses on port 80 at a maximum 10 Mbps can be run as follows:
 
     $ zmap --bandwidth=10M --target-port=80 --max-targets=10000 --output-file=results.csv
-Or more concisely specified as:
+
+Or more concisely:
 
     $ zmap -B 10M -p 80 -n 10000 -o results.csv
+
 ZMap can also be used to scan specific subnets or CIDR blocks. For example, to scan only 10.0.0.0/8 and 192.168.0.0/16 on port 80, run:
 
     zmap -p 80 -o results.csv 10.0.0.0/8 192.168.0.0/16
+
 If the scan started successfully, ZMap will output status updates every one second similar to the following:
 
     0% (1h51m left); send: 28777 562 Kp/s (560 Kp/s avg); recv: 1192 248 p/s (231 p/s avg); hits: 0.04%
