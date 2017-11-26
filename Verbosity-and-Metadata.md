@@ -4,6 +4,8 @@ There are several types of on-screen output that ZMap produces. By default, ZMap
 0:01 12%; send: 10000 done (15.1 Kp/s avg); recv: 144 143 p/s (141 p/s avg); hits: 1.44%
 ```
 
+## Log
+
 ZMap also prints out informational messages during scanner configuration such as the following, which can be controlled with the `--verbosity` argument.
 
 ```
@@ -16,6 +18,8 @@ Aug 11 16:17:03.975 [DEBUG] send: will send from 1 address on 28233 source ports
 Aug 11 16:17:03.975 [DEBUG] send: using bandwidth 10000000 bits/s, rate set to 14880 pkt/s
 Aug 11 16:17:03.985 [DEBUG] recv: thread started
 ```
+
+## Metadata
 
 ZMap also supports printing out a grep-able summary at the end of the scan, similar to below, which can be invoked with the `--summary` flag.
 
@@ -49,3 +53,5 @@ exc	rst-received-total			166779002
 adv	source-port-secret			37952
 adv	permutation-gen				4215763218
 ```
+
+## Real-Time Updates
