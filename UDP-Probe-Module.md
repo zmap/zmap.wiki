@@ -24,7 +24,7 @@ $ zmap -M udp -p 137 --probe-args=file:netbios_137.pkt -N 100 -f saddr,data -o -
 The example below will send a SIP 'OPTIONS' request to UDP port 5060. This uses a template file that is included with the ZMap distribution.
 
 ```
- $ zmap -M udp -p 5060 --probe-args=file:sip_options.tpl -N 100 -f saddr,data -o -
+ $ zmap -M udp -p 5060 --probe-args=template:sip_options.tpl -N 100 -f saddr,data -o -
 ```
 UDP payload templates are still experimental. You may encounter crashes when more using more than one send thread (-T) and there is a significant decrease in performance compared to static payloads. A template is simply a payload file that contains one or more field specifiers enclosed in a `${}` sequence. Some protocols, notably SIP, require the payload to reflect the source and destination of the packet. Other protocols, such as portmapper and DNS, contain fields that should be randomized per request or risk being dropped by multi-homed systems scanned by ZMap.
 
