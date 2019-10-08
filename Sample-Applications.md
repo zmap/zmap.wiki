@@ -19,7 +19,7 @@ In forge-socket, we utilize a kernel module by the same name, that allows us to 
 
 To use forge-socket, you will need the forge-socket kernel module, available from github. You should git clone `git@github.com:ewust/forge_socket.git` in the ZMap root source directory, and then cd into the forge_socket directory, and run make. Install the kernel module with insmod forge_socket.ko as root.
 
-You must also tell the kernel not to send RST packets. An easy way to disable RST packets system wide is to use iptables. `iptables -A OUTPUT -p tcp -m tcp --tcp-flgas RST,RST RST,RST -j DROP` as root will do this, though you may also add an optional `--dport X` to limit this to the port (X) you are scanning. To remove this after your scan completes, you can run `iptables -D OUTPUT -p tcp -m tcp --tcp-flags RST,RST RST,RST -j DROP` as root.
+You must also tell the kernel not to send RST packets. An easy way to disable RST packets system wide is to use iptables. `iptables -A OUTPUT -p tcp -m tcp --tcp-flags RST,RST RST,RST -j DROP` as root will do this, though you may also add an optional `--dport X` to limit this to the port (X) you are scanning. To remove this after your scan completes, you can run `iptables -D OUTPUT -p tcp -m tcp --tcp-flags RST,RST RST,RST -j DROP` as root.
 
 Now you should be able to build the forge-socket ZMap example program. To run it, you must use the extended_file ZMap output module:
 
