@@ -18,5 +18,15 @@ zmap -p 443 -s 3 -n 1000000 -o results
 In order to determine which one million hosts were going to be scanned, you could run the scan in dry-run mode which will print out the packets that would be sent instead of performing the actual scan.
 ```
 zmap -p 443 -s 3 -n 1000000 --dryrun | grep daddr
-	| awk -F'daddr: ' '{print $2}' | sed 's/ |.*//;' 
+	| awk -F'daddr: ' '{print $2}' | sed 's/ |.*//;'
 ```
+
+ZMap allow for sharding a scan across multiple machines using the `--shards` and `--shard` flags. Using these flags requires the use of the `--seed` flag. For example, to split a scan across three machines, have each machine run **one** of the following commands:
+
+```
+zmap -p 443 --shards 3 --shard 0 --seed 1234
+zmap -p 443 --shards 3 --shard 1 --seed 1234
+zmap -p 443 --shards 3 --shard 2 --seed 1234
+```
+
+The seed and shard count **must** be the same across each machine.
