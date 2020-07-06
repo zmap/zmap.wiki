@@ -36,3 +36,5 @@ If you are looking to scan only a random portion of the internet, checkout [http
 
 *Heads Up!* The default ZMap configuration uses the blocklist file at `/etc/zmap/blocklist.conf`, which contains locally scoped address space and reserved IP ranges. The default configuration can be changed by editing `/etc/zmap/zmap.conf`.
 
+For allowlists larger than 1M hosts, use `-I`, which allows a list of target IPs to scan. Note that this file must be specified using individual IP addresses, rather than CIDRs. ZMap output can be used as an input for `-I`. This may use more memory than an allowlist, if the IPs are grouped. However, it will be much more CPU efficient for disparate sets of IPs and for large allowlists. When using `-I`, you may need to adjust rate, as it can _free up_ CPU to be used by the receive thread on low-end systems, or _increase CPU_, as sends may happen more quickly. This will depend on your scanning hardware.
+
