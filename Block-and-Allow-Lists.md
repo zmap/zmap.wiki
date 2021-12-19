@@ -32,7 +32,7 @@ Blocklist files should be formatted with a single network prefix in CIDR notatio
 224.0.0.0/4         # RFC5771: Multicast/Reserved
 ```
 
-If you are looking to scan only a random portion of the internet, checkout [https://github.com/zmap/zmap/wiki/Rate-Limiting-and-Sampling](Sampling), instead of using allowlisting and blocklisting.
+If you are looking to scan only a random portion of the internet, checkout <https://github.com/zmap/zmap/wiki/Rate-Limiting-and-Sampling>, instead of using allowlisting and blocklisting.
 
 *Heads Up!* The default ZMap configuration uses the blocklist file at `/etc/zmap/blocklist.conf`, which contains locally scoped address space and reserved IP ranges. The default configuration can be changed by editing `/etc/zmap/zmap.conf`.
 
