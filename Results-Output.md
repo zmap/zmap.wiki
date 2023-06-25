@@ -1,4 +1,4 @@
-ZMap can produce results in several formats through the use of output modules. By default, ZMap only supports csv output, however support for redis and json can be compiled in. The results sent to these output modules may be filtered using an output filter. The fields the output module writes are specified by the user. By default, ZMap will return results in csv format and if no output file is specified, ZMap will not produce specific results. It is also possible to write your own output module; see Writing Output Modules for information.
+ZMap can produce results in several formats through the use of output modules. By default, ZMap only supports CSV and JSON output. The results sent to these output modules may be filtered using an output filter. The fields the output module writes are specified by the user. By default, ZMap will return results in CSV format and if no output file is specified, ZMap will not produce specific results. It is also possible to write your own output module; see Writing Output Modules for information.
 
 * `-o, --output-file=p` File to write output to
 * `-O, --output-module=p` Invoke a custom output module
@@ -79,15 +79,13 @@ synack, 152.75.208.114, 10.0.0.9, 80, 52498, 460383682, 4040786862, 0, 0,2013-08
 synack, 23.72.138.74, 10.0.0.9, 80, 33480, 810393698, 486476355, 0, 0,2013-08-15 18:55:47.710
 ```
 
-## Redis
-
-The redis output module allows addresses to be added to a Redis queue instead of being saved to file which ultimately allows ZMap to be incorporated with post processing tools.
-
-*Heads Up!* ZMap does not build with Redis support by default. If you are building ZMap from source, you can build with Redis support by running CMake with -DWITH_REDIS=ON.
-
 ## JSON
 
 The JSON output module operates similar to the CSV module, except it writes output in JSON format to a file. The JSON file can then be easily imported into other programs that can read JSON.
 
 *Heads Up!* ZMap does not build with JSON support by default. If you are building ZMap from source, you can build with JSON support by running CMake with -DWITH_JSON=ON.
+
+## Redis and Databases
+
+ZMap no longer contains support to ouput directly to Redis, due to the fickle nature of external IO in C. If you want to load ZMap results into Redis as they come, we recommend you pipe ZMap output through ZTee (including in the repository), and then write custom scripts (e.g. in Python) to parse ZTee output and send rows to Redis or another database.
 
