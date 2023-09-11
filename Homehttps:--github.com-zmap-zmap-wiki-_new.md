@@ -8,7 +8,7 @@ Or more concisely:
 
     $ zmap -B 10M -p 80 -n 10000 -o results.csv
 
-ZMap can also be used to scan specific subnets or CIDR blocks. For example, to scan only 10.0.0.0/8 and 192.168.0.0/16 on TCP/80, run:
+ZMap can scan specific subnets or CIDR blocks. For example, to scan only 10.0.0.0/8 and 192.168.0.0/16 on TCP/80, run:
 
     $ zmap -p 80 10.0.0.0/8 192.168.0.0/16
 
