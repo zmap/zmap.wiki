@@ -35,7 +35,7 @@ By default, ZMap will output the list of distinct IP addresses that responded su
     217.120.143.111
     50.195.22.82
 
-We strongly encourage you to use a blacklist file, to exclude both reserved/unallocated IP space (e.g. multicast, [RFC 1918](https://tools.ietf.org/html/rfc1918)), as well as networks that request to be excluded from your scans. By default, ZMap will utilize a simple blacklist file containing reserved and unallocated addresses located at `/etc/zmap/blacklist.conf`. [[more information](https://github.com/zmap/zmap/wiki/Block-and-Allow-Lists)]
+We strongly encourage you to use a blacklist file, to exclude both reserved/unallocated IP space (e.g. multicast, [RFC 1918](https://tools.ietf.org/html/rfc1918)), as well as networks that request to be excluded from your scans. By default, ZMap will utilize a simple blacklist file containing reserved and unallocated addresses located at `/etc/zmap/blocklist.conf`. [[more information](https://github.com/zmap/zmap/wiki/Block-and-Allow-Lists)]
 
 If you find yourself specifying certain settings, such as your maximum bandwidth or blacklist file every time you run ZMap, you can specify these in `/etc/zmap/zmap.conf` or use a custom configuration file. 
 
