@@ -27,7 +27,7 @@ These updates provide information about the current state of the scan and are of
 
 If you do not know the scan rate that your network can support, you may want to experiment with different scan rates or bandwidth limits to find the fastest rate that your network can support before you see decreased results.
 
-By default, ZMap will output the list of distinct IP addresses that responded successfully (e.g. with a SYN ACK packet) similar to the following. There are several additional formats (e.g. [JSON](https://github.com/zmap/zmap/wiki/Results-Output#json) and [Redis](https://github.com/zmap/zmap/wiki/Results-Output#redis)) for outputting results. Additional output fields can be specified and the results can be filtered using an output filter. [[more information](https://github.com/zmap/zmap/wiki/Results-Output)]
+By default, ZMap will output the list of distinct IP addresses that responded successfully (e.g. with a SYN ACK packet) similar to the following. There are several additional formats (e.g., CSV and JSON) for outputting results. Additional output fields can be specified and the results can be filtered using an output filter. [[more information](https://github.com/zmap/zmap/wiki/Results-Output)]
 
     115.237.116.119
     23.9.117.80
