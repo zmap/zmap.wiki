@@ -29,4 +29,4 @@ zmap -p 443 --shards 3 --shard 1 --seed 1234
 zmap -p 443 --shards 3 --shard 2 --seed 1234
 ```
 
-The seed and shard count **must** be the same across each machine.
+The seed, shard count, and ZMap version **must** be the same across each machine.
