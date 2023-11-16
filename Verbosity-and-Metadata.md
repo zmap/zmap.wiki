@@ -53,5 +53,3 @@ exc	rst-received-total			166779002
 adv	source-port-secret			37952
 adv	permutation-gen				4215763218
 ```
-
-## Real-Time Updates
