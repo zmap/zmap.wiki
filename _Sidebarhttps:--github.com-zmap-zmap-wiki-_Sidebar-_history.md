@@ -1,4 +1,5 @@
 1. [[Home]]
+2. [[Getting Started]]
 3. [[Scanning Best Practices]]
 4. [Installing ZMap](https://github.com/zmap/zmap/blob/main/INSTALL.md)
 4. Global Options
