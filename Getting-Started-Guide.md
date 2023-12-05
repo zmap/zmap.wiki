@@ -1,6 +1,4 @@
-Learn best by doing? Want some guided examples to walk through basic scanning with ZMap to get your feet wet? This is the place to start!
-
-The ZMap team created this guide to help newcomers get accustomed to scanning, but if something is still unclear feel free to ask in our [Github Discussions](https://github.com/zmap/zmap/discussions) page, *the* place to interact with the ZMap community!
+Learn best by doing? Want some guided examples to walk through basic scanning with ZMap to get your feet wet? This is the place to start! The ZMap team created this guide to help newcomers get accustomed to scanning, but if something is still unclear feel free to ask in our [Github Discussions](https://github.com/zmap/zmap/discussions) page, *the* place to interact with the ZMap community!
 
 We'll cover:
 - Installing ZMap
