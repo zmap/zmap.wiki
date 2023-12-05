@@ -312,3 +312,4 @@ If you're unable to locate the files, try running `sudo find . -name "blocklist.
 - [Github Discussions](https://github.com/zmap/zmap/discussions) - Where you can share your questions, fun projects, or interact with the community/ZMap team!
 - [ZMap Paper](https://zmap.io/paper.pdf)             - The research paper giving further details into the motivation, design, and architecture of ZMap.
 - `man zmap`                    - We outlined the most common flags/CLI parameters in this `Getting Started` guide, but further details/flags are available in the `man` pages.
+- [Scanning Best Practices](https://github.com/zmap/zmap/wiki/Scanning-Best-Practices)
