@@ -10,9 +10,8 @@ We'll cover:
 - Further Resources
 
 ## Installing
-ZMap is available through many common package managers, or you can compile from source. Full instructions are available [here](https://github.com/zmap/zmap/blob/main/INSTALL.md).
+ZMap is available through many common package managers, or you can compile from source. Full instructions are available [here](https://github.com/zmap/zmap/blob/main/INSTALL.md). To check that you've installed everything correctly, run with `zmap --version`.
 
-To check that you've installed everything correctly, run with `zmap --version`.
 ## Warning on Scanning Rate
 By default, ZMap will scan as fast as your Network-interface card allows. Since ZMap composes Ethernet frames directly, it doesn't have any concept of congestion control (as you'd get by default with TCP). 
 This has two potential pitfalls:
