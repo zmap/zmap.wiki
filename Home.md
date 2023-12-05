@@ -1,4 +1,6 @@
-ZMap is a network scanner designed to perform comprehensive scans of the IPv4 address space or large portions of it. 
+ZMap is a network scanner designed to perform comprehensive scans of the IPv4 address space or large portions of it.
+
+If you're new to ZMap or want a follow-along guide, check out the [[Getting Started Guide]]. 
 
 By default, ZMap will perform a TCP SYN scan on the specified port at the maximum rate possible. A more conservative configuration that will scan 10,000 random addresses on port 80 at a maximum 10 Mbps can be run as follows:
 
