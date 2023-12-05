@@ -283,21 +283,24 @@ You can scan multiple subnets with the same scan as well.
 zmap -p 80 10.0.0.0/8 192.168.0.0/16 (scan both subnets on TCP/80)
 ```
 
-## Default Blocked IP's
+## ZMap's Config Files
 
 By default, ZMap doesn't scan the *entire* IPv4 space. There are two files that include subnets that are not scanned by default. You can change these files to explicitly scan those ranges, however in each case there's a reason they're not scanned by default.
 
 ### `blocklist.conf`
 
-`blocklist.conf` includes the subnets which have been defined by RFC's to be not for public use, these are not scanned by default.
+`blocklist.conf` includes the subnets which have been defined by RFC's (e.g. multicast, [RFC 1918](https://tools.ietf.org/html/rfc1918) to be reserved/unallocated, these are not scanned by default.
 
 ### `blacklist.conf`
 
 ZMap has been used for many research projects and is currently being maintained in-part by the [Empirical Security Research Group](https://esrg.stanford.edu) at Stanford University. Several institutions/ISP's/individuals have reached out to the lab to have their subnets blacklisted from further ZMap scans. Their subnets are listed in the `blacklist.conf` and are not scanned by default.
 
+### `zmap.conf`
+If you find yourself specifying certain settings, such as your maximum bandwidth or blacklist file every time you run ZMap, you can specify these in `/etc/zmap/zmap.conf` or use a custom configuration file.
+
 ### Finding the Config Files on your Installation
 
-You can find this file in your installation *usually* at `/etc/zmap/blocklist.conf`.
+You can find these files in your installation *usually* at `/etc/zmap/...conf`.
 
 If you installed ZMap with a package manager, it may have installed the config files in it's own location.
 
