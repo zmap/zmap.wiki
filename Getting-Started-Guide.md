@@ -13,7 +13,7 @@ We'll cover:
 ZMap is available through many common package managers, or you can compile from source. Full instructions are available [here](https://github.com/zmap/zmap/blob/main/INSTALL.md). To check that you've installed everything correctly, run with `zmap --version`.
 
 ## Warning on Scanning Rate
-By default, ZMap will scan as fast as your Network-interface card allows. Since ZMap composes Ethernet frames directly, it doesn't have any concept of congestion control (as you'd get by default with TCP). 
+By default, ZMap will scan as fast as your network-interface card allows. Since ZMap composes Ethernet frames directly, it doesn't have any concept of congestion control (as you'd get by default with TCP). 
 This has two potential pitfalls:
 	1. Target Subnet DDOS - If you have a 10 Gb/s link, you could inadvertently DDOS the network on the other side.
 	2. Home LAN Saturation - Without any throttling, ZMap can fully saturate the WAN link to your ISP. This will limit the bandwidth available to other people/devices on your home LAN.
