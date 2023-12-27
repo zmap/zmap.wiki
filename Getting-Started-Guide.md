@@ -286,11 +286,7 @@ By default, ZMap doesn't scan the *entire* IPv4 space. There are two files that 
 
 ### `blocklist.conf`
 
-`blocklist.conf` includes the subnets which have been defined by RFC's (e.g. multicast, [RFC 1918](https://tools.ietf.org/html/rfc1918) to be reserved/unallocated, these are not scanned by default.
-
-### `blacklist.conf`
-
-ZMap has been used for many research projects and is currently being maintained in-part by the [Empirical Security Research Group](https://esrg.stanford.edu) at Stanford University. Several institutions/ISP's/individuals have reached out to the lab to have their subnets blacklisted from further ZMap scans. Their subnets are listed in the `blacklist.conf` and are not scanned by default.
+`blocklist.conf` includes the subnets which have been defined by RFC's (e.g. multicast, [RFC 1918](https://tools.ietf.org/html/rfc1918) to be reserved/unallocated, these are not scanned by default. You can add to this file if you wish to not scan certain IPs/subnets.
 
 ### `zmap.conf`
 If you find yourself specifying certain settings, such as your maximum bandwidth or blacklist file every time you run ZMap, you can specify these in `/etc/zmap/zmap.conf` or use a custom configuration file.
