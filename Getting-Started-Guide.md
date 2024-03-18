@@ -39,7 +39,7 @@ Let's start your first scan. We're going to send a `TCP SYN` packet to all IP's 
 
 Run the following command:
 ```shell
-zmap -p 80 -r 128 171.67.70.0/23
+sudo zmap -p 80 -r 128 171.67.70.0/23
 ```
 
 You should get some output similar to:
@@ -130,7 +130,9 @@ With a large enough target range, there's much less worry about overloading a ta
 #### **1 Thread Send Rate**
 ```shell
 sudo zmap -p 80 -o "output.csv" -B 1G --sender-threads=1 171.67.70.0/2
-...
+```
+
+```shell
  0:00 0%; send: 211 1 p/s (3.69 Kp/s avg); recv: 0 0 p/s (0 p/s avg); drops: 0 p/s (0 p/s avg); hitrate: 0.00%
  0:00 0%; send: 400 274 Kp/s (6.92 Kp/s avg); recv: 0 0 p/s (0 p/s avg); drops: 0 p/s (0 p/s avg); hitrate: 0.00%
  0:01 0%; send: 505473 505 Kp/s (478 Kp/s avg); recv: 5176 5.17 Kp/s (4.89 Kp/s avg); drops: 0 p/s (0 p/s avg); hitrate: 1.02%
@@ -147,7 +149,9 @@ sudo zmap -p 80 -o "output.csv" -B 1G --sender-threads=1 171.67.70.0/2
 #### **4 Thread Send Rate**
 ```shell
 sudo zmap -p 80 -o "output.csv" -B 1G --sender-threads=4 171.67.70.0/2
-...
+```
+
+```shell
  0:00 0%; send: 360 1 p/s (5.31 Kp/s avg); recv: 0 0 p/s (0 p/s avg); drops: 0 p/s (0 p/s avg); hitrate: 0.00%
  0:00 0%; send: 586 388 Kp/s (8.58 Kp/s avg); recv: 0 0 p/s (0 p/s avg); drops: 0 p/s (0 p/s avg); hitrate: 0.00%
  0:01 0%; send: 1125395 1.12 Mp/s (1.05 Mp/s avg); recv: 11804 11.8 Kp/s (11.0 Kp/s avg); drops: 0 p/s (0 p/s avg); hitrate: 1.05%
@@ -174,7 +178,9 @@ As mentioned in the previous section, you may wish to increase the `--probes=N` 
 For example:
 ```shell
 sudo zmap -p 80 --probes=5 -B 100M --dedup-method=none 171.67.70.0/10
-...
+```
+
+```shell
  0:00 0%; send: 42 1 p/s (821 p/s avg); recv: 0 0 p/s (0 p/s avg); drops: 0 p/s (0 p/s avg); hitrate: 0.00%
 171.67.224.74
 171.67.224.74
@@ -208,7 +214,9 @@ In our earlier example (`sudo zmap -p 80 -o "output.csv" -B 1G --sender-threads=
 
 ```shell
 sudo zmap -p 80 -B 100M -N 10
-...
+```
+
+```shell
  0:00 0%; send: 0 0 p/s (0 p/s avg); recv: 0 0 p/s (0 p/s avg); drops: 0 p/s (0 p/s avg); hitrate: 0.00%
  0:00 0%; send: 0 0 p/s (0 p/s avg); recv: 0 0 p/s (0 p/s avg); drops: 0 p/s (0 p/s avg); hitrate: 0.00%
 104.252.154.129
@@ -229,7 +237,9 @@ Dec 05 22:19:22.112 [INFO] zmap: completed
 Run the above command again...
 ```shell
 sudo zmap -p 80 -B 100M -N 10
-...
+```
+
+```shell
  0:00 0%; send: 0 0 p/s (0 p/s avg); recv: 0 0 p/s (0 p/s avg); drops: 0 p/s (0 p/s avg); hitrate: 0.00%
  0:00 0%; send: 17 62.7 Kp/s (305 p/s avg); recv: 0 0 p/s (0 p/s avg); drops: 0 p/s (0 p/s avg); hitrate: 0.00%
 206.2.159.123
@@ -257,7 +267,9 @@ You may want to have reproducibility in your scan's order, so you can use the `-
 You can scan across multiple ports. In this case, ZMap will send a TCP `SYN` packet to each IP/Port pair. 
 ```shell
 sudo zmap -p 22,80 -B 100M -N 10 171.67.70.0/10
-...
+```
+
+```shell
  0:00 0%; send: 824 1 p/s (10.7 Kp/s avg); recv: 0 0 p/s (0 p/s avg); drops: 0 p/s (0 p/s avg); hitrate: 0.00%
  0:00 0%; send: 1163 623 Kp/s (15.0 Kp/s avg); recv: 0 0 p/s (0 p/s avg); drops: 0 p/s (0 p/s avg); hitrate: 0.00%
 125.6.184.89,80
