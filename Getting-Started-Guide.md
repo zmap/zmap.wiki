@@ -289,7 +289,7 @@ Nov 28 23:15:06.878 [INFO] zmap: completed
 
 You can scan multiple subnets with the same scan as well.
 ```shell
-zmap -p 80 10.0.0.0/8 192.168.0.0/16 (scan both subnets on TCP/80)
+sudo zmap -p 80 10.0.0.0/8 192.168.0.0/16 (scan both subnets on TCP/80)
 ```
 
 ## ZMap's Config Files
