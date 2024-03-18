@@ -84,7 +84,7 @@ It's nice to have all output in one screen, but you might want to separate IP/Po
 ### Output
 The `-o` or `--output-file` flag allows us to specify where we'd like IP/Port pair hits to go. Try using the `-o` flag like this:
 ```shell
-zmap -p 80 -o "output.csv" -r 128 171.67.70.0/23
+sudo zmap -p 80 -o "output.csv" -r 128 171.67.70.0/23
 ```
 
 You should get output similar to:
