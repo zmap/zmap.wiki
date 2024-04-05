@@ -17,9 +17,9 @@ ZMap is available through many common package managers, or you can compile from 
 By default, ZMap will scan as fast as your network card allows. Since ZMap directly composes Ethernet frames, it doesn't have any concept of congestion control (as you'd get by default with TCP).
 This has two potential pitfalls:
 
-* Target Network DoS: If you scan a small subnet (e.g., a single organization) at a very high rate, you can easily accidentally DOS the destination network. We recommend running scans at 1Gbps or faster unless you're scanning the full Internet. You'll have more success running at a rate closer under 10Mbps if you're scanning a single network. 
+* _Target Network DoS:_ If you scan a small subnet (e.g., a single organization) at a very high rate, you can easily accidentally DOS the destination network. We recommend running scans at 1Gbps or faster unless you're scanning the full Internet. You'll have more success running at a rate closer under 10Mbps if you're scanning a single network. 
 
-* Source Network overload. Regardless of how many hosts you are scanning, you also risk the possibility of overloading your _source_ network (i.e., the network you're using to scan the Internet). Many pieces of network equipment that advertise only _throughput_ numbers (e.g., 1Gbps) cannot handle that full speed using minimum sized packets (since this requires handling the theoretical maximum packet per second rate of the equipment.) 
+* _Source Network overload:_ Regardless of how many hosts you are scanning, you also risk the possibility of overloading your _source_ network (i.e., the network you're using to scan the Internet). Many pieces of network equipment that advertise only _throughput_ numbers (e.g., 1Gbps) cannot handle that full speed using minimum sized packets (since this requires handling the theoretical maximum packet per second rate of the equipment.) 
 
 To reduce the impact on destination networks, ZMap scans in-scope IP addresses in a random order. This means the load in a given time period placed on a target subnet depends both on ZMap's rate of scanning and the size of the target range.
 
@@ -28,9 +28,12 @@ To reduce the impact on destination networks, ZMap scans in-scope IP addresses i
 In the image above, the different subnets being scanned are represented by colored lines. So a "good" scanning rate can be faster if the target scanned is larger, since the load is more spread out.
 
 Not only is this about being a altruistic internet citizen, overloading a target network can lead to:
-	1. Network administrators blocking your IP
-	2. Routers dropping your scan packets
-	3. Depriving other LAN users of internet bandwidth
+
+1. Network administrators blocking your IP
+
+2. Routers dropping your scan packets
+
+3. Depriving other LAN users of internet bandwidth
 
 #1 and #2 will both lead to inaccurate scan results since there's no way to differentiate if no response to a scan is due to no host being present, a firewall blocking your IP, or a dropped packet en-route.
 More details available in the Increasing Scan Accuracy section.
