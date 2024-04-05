@@ -1,4 +1,4 @@
-Learn best by doing? Want some guided examples to walk through basic scanning with ZMap to get your feet wet? This is the place to start! The ZMap team created this guide to help newcomers get accustomed to scanning, but if something is still unclear feel free to ask in our [Github Discussions](https://github.com/zmap/zmap/discussions) page, *the* place to interact with the ZMap community!
+Learn best by doing? Want some guided examples to walk through basic scanning with ZMap to get your feet wet? This is the place to start! The ZMap team created this guide to help newcomers get accustomed to scanning, but if something is still unclear feel free to ask in our [Github Discussions](https://github.com/zmap/zmap/discussions).
 
 We'll cover:
 - Installing ZMap
@@ -9,16 +9,19 @@ We'll cover:
 - Default Blocked Subnets
 - Further Resources
 
-## Installing
-ZMap is available through many common package managers, or you can compile from source. Full instructions are available [here](https://github.com/zmap/zmap/blob/main/INSTALL.md). To check that you've installed everything correctly, run with `zmap --version`.
+## Installation
+ZMap is available through many common package managers, or you can compile from source. Full instructions are available [here](https://github.com/zmap/zmap/blob/main/INSTALL.md). To check that you've installed everything correctly, run with `zmap --version`. We recommend using version 4.1.0-RC2 currently.
 
-## Warning on Scanning Rate
-By default, ZMap will scan as fast as your network-interface card allows. Since ZMap composes Ethernet frames directly, it doesn't have any concept of congestion control (as you'd get by default with TCP). 
+## ⚠️ Warning on Scanning Rate
+
+By default, ZMap will scan as fast as your network card allows. Since ZMap directly composes Ethernet frames, it doesn't have any concept of congestion control (as you'd get by default with TCP).
 This has two potential pitfalls:
-	1. Target Subnet DDOS - If you have a 10 Gb/s link, you could inadvertently DDOS the network on the other side.
-	2. Home LAN Saturation - Without any throttling, ZMap can fully saturate the WAN link to your ISP. This will limit the bandwidth available to other people/devices on your home LAN.
 
-Additionally, ZMap will scan the IP's within the target range in a random order. This means the load in a given time period placed on a target subnet depends both on ZMap's rate of scanning and the size of the target range.
+* Target Network DoS: If you scan a small subnet (e.g., a single organization) at a very high rate, you can easily accidentally DOS the destination network. We recommend running scans at 1Gbps or faster unless you're scanning the full Internet. You'll have more success running at a rate closer under 10Mbps if you're scanning a single network. 
+
+* Source Network overload. Regardless of how many hosts you are scanning, you also risk the possibility of overloading your _source_ network (i.e., the network you're using to scan the Internet). Many pieces of network equipment that advertise only _throughput_ numbers (e.g., 1Gbps) cannot handle that full speed using minimum sized packets (since this requires handling the theoretical maximum packet per second rate of the equipment.) 
+
+To reduce the impact on destination networks, ZMap scans in-scope IP addresses in a random order. This means the load in a given time period placed on a target subnet depends both on ZMap's rate of scanning and the size of the target range.
 
 ![target_subnet_load](https://github.com/zmap/zmap/assets/23459798/8642008a-df16-40ac-a7ec-d9389964e7b3)
 
