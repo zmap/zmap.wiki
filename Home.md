@@ -10,7 +10,7 @@ Or more concisely:
 
     $ zmap -B 10M -p 80 -n 10000 -o results.csv
 
-ZMap can scan specific subnets or CIDR blocks. For example, to scan only 10.0.0.0/8 and 192.168.0.0/16 on TCP/80, run:
+By default, ZMap will scan 0.0.0.0/0, all IPv4 addresses. However, ZMap can also scan specific subnets or CIDR blocks. For example, to scan only 10.0.0.0/8 and 192.168.0.0/16 on TCP/80, you would run:
 
     $ zmap -p 80 10.0.0.0/8 192.168.0.0/16
 
@@ -25,9 +25,11 @@ If the scan started successfully, ZMap will output real-time status updates:
     0% (1h50m left); send: 39676 535 Kp/s (555 Kp/s avg); recv: 1663 220 p/s (232 p/s avg); hits: 0.04%
     0% (1h50m left); send: 45372 570 Kp/s (557 Kp/s avg); recv: 1890 226 p/s (232 p/s avg); hits: 0.04%
 
-These updates provide information about the current state of the scan and are of the following form: %-complete (est time remaining); packets-sent curr-send-rate (avg-send-rate); recv: packets-recv recv-rate (avg-recv-rate); hits: hit-rate.
+These updates provide information about the current state of the scan and are of the following form: 
 
-If you do not know the scan rate that your network can support, you may want to experiment with different scan rates or bandwidth limits to find the fastest rate that your network can support before you see decreased results.
+    %-complete (est time remaining); packets-sent curr-send-rate (avg-send-rate); recv: packets-recv recv-rate (avg-recv-rate); hits: hit-rate
+
+⚠️ **Warning!** If you do not know the scan rate that your network can support, you should experiment with different scan rates or bandwidth limits to find the fastest rate that your network can support before you see decreased results.
 
 By default, ZMap will output the list of distinct IP addresses that responded successfully (e.g. with a SYN ACK packet) similar to the following. There are several additional formats (e.g., CSV and JSON) for outputting results. Additional output fields can be specified and the results can be filtered using an output filter. [[more information](https://github.com/zmap/zmap/wiki/Results-Output)]
 
