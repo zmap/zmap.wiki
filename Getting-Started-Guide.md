@@ -45,7 +45,10 @@ The ZMap CLI offers the ability to set the number of sending threads with `-T nu
 
 As a general rule, we recommend sticking to <= 8 sending threads, since we've found performance plateaus after this point. Additionally, using very large thread counts (> 32) will *not* increase scan performance and could lead to you encountering packet sending issues or encountering packet drop leading to inaccurate scan results. 
 
-To be clear, there is zero benefit in creating more threads than you have cores on your machine. The sending threads are all sending as fast as possible and increasing threads over core count will lead to core contention. As with scanning rate, we recommend starting with less and increasing as needed to ensure your scans are accurate and you minimize host and network strain.
+To be clear, there is zero benefit in creating more threads than you have cores on your machine. The sending threads are all sending as fast as possible and increasing threads over core count will lead to core contention. 
+
+[!info]
+As with scanning rate, we recommend starting with less and increasing as needed to ensure your scans are accurate and you minimize host and network strain.
 
 ## Running Your First Scan
 
