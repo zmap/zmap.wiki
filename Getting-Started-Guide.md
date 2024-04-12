@@ -48,7 +48,7 @@ As a general rule, we recommend sticking to <= 8 sending threads, since we've fo
 To be clear, there is zero benefit in creating more threads than you have cores on your machine. The sending threads are all sending as fast as possible and increasing threads over core count will lead to core contention. 
 
 > [!TIP]
-> As with scanning rate, we recommend starting with less and increasing as needed to ensure your scans are accurate and you minimize host > and network strain.
+> As with scanning rate, we recommend starting with less and increasing as needed to ensure your scans are accurate and you minimize host and network strain.
 
 ## Running Your First Scan
 
