@@ -41,7 +41,11 @@ More details available in the Increasing Scan Accuracy section.
 We've listed what we feel are sane bandwidth/probe throttling parameters in the given examples based on the size of the target scanned, but a good rule of thumb is to scan at the slowest rate your specific application requires. 
 
 ## ⚠️ Warning on Threads
-The ZMap CLI offers the ability to set the number of sending threads with `-T number_of_threads`. A thread for receiving packets and for monitoring scan progress are also created, so the number of threads ZMap requires is `2 + T` where T is the number of threads you set (4 by default unless the host has < 4 cores). As a general rule, we recommend sticking to <= 8 sending threads, since we've found performance plateaus after this point. Additionally, using very large thread counts (> 32) will *not* increase scan performance and could lead to you encountering packet sending issues or encountering packet drop leading to inaccurate scan results. To be clear, there is zero benefit in creating more threads than you have cores on your machine. The sending threads are all sending as fast as possible and increasing threads over core count will lead to core contention. As with scanning rate, we recommend starting with less and increasing as needed to ensure your scans are accurate and you minimize host and network strain.
+The ZMap CLI offers the ability to set the number of sending threads with `-T number_of_threads`. A thread for receiving packets and for monitoring scan progress are also created, so the number of threads ZMap requires is `2 + T` where T is the number of threads you set (4 by default unless the host has < 4 cores). 
+
+As a general rule, we recommend sticking to <= 8 sending threads, since we've found performance plateaus after this point. Additionally, using very large thread counts (> 32) will *not* increase scan performance and could lead to you encountering packet sending issues or encountering packet drop leading to inaccurate scan results. 
+
+To be clear, there is zero benefit in creating more threads than you have cores on your machine. The sending threads are all sending as fast as possible and increasing threads over core count will lead to core contention. As with scanning rate, we recommend starting with less and increasing as needed to ensure your scans are accurate and you minimize host and network strain.
 
 ## Running Your First Scan
 
