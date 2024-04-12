@@ -17,7 +17,7 @@ ZMap is available through many common package managers, or you can compile from 
 By default, ZMap will scan as fast as your network card allows. Since ZMap directly composes Ethernet frames, it doesn't have any concept of congestion control (as you'd get by default with TCP).
 This has two potential pitfalls:
 
-* _Target Network DoS:_ If you scan a small subnet (e.g., a single organization) at a very high rate, you can easily accidentally DOS the destination network. We recommend running scans at 1Gbps or faster unless you're scanning the full Internet. You'll have more success running at a rate closer under 10Mbps if you're scanning a single network. 
+* _Target Network DoS:_ If you scan a small subnet (e.g., a single organization) at a very high rate, you can easily accidentally DOS the destination network. We recommend *not* running scans at 1Gbps or faster unless you're scanning the full Internet. You'll have more success running at a rate closer under 10Mbps if you're scanning a single network. 
 
 * _Source Network overload:_ Regardless of how many hosts you are scanning, you also risk the possibility of overloading your _source_ network (i.e., the network you're using to scan the Internet). Many pieces of network equipment that advertise only _throughput_ numbers (e.g., 1Gbps) cannot handle that full speed using minimum sized packets (since this requires handling the theoretical maximum packet per second rate of the equipment.) 
 
