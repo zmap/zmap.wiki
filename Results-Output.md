@@ -14,9 +14,9 @@ ZMap has a variety of fields it can output beyond IP address. These fields can b
 ```
 $ zmap --probe-module="tcp_synscan" --list-output-fields
 saddr           string: source IP address of response
-saddr-raw          int: network order integer form of source IP address
+saddr_raw          int: network order integer form of source IP address
 daddr           string: destination IP address of response
-daddr-raw          int: network order integer form of destination IP address
+daddr_raw          int: network order integer form of destination IP address
 ipid               int: IP identification number of response
 ttl                int: time-to-live of response packet
 sport              int: TCP source port
@@ -25,18 +25,22 @@ seqnum             int: TCP sequence number
 acknum             int: TCP acknowledgement number
 window             int: TCP window
 classification  string: packet classification
-success            int: is response considered success
-repeat             int: is response a repeat response from host
-cooldown           int: Was response received during the cooldown period
-timestamp-str   string: timestamp of when response arrived in ISO8601 format.
-timestamp-ts       int: timestamp of when response arrived in seconds since Epoch
-timestamp-us       int: microsecond part of timestamp (e.g. microseconds since 'timestamp-ts')
+success           bool: is response considered success
+icmp_responder  string: Source IP of ICMP_UNREACH messages
+icmp_type          int: icmp message type
+icmp_code          int: icmp message sub type code
+icmp_unreach_str string: for icmp_unreach responses, the string version of icmp_code (e.g. network-unreach)
+repeat            bool: Is response a repeat response from host
+cooldown          bool: Was response received during the cooldown period
+timestamp_str   string: timestamp of when response arrived in ISO8601 format.
+timestamp_ts       int: timestamp of when response arrived in seconds since Epoch
+timestamp_us       int: microsecond part of timestamp (e.g. microseconds since 'timestamp-ts')
 ```
 
 To select which fields to output, any combination of the output fields can be specified as a comma-separated list using the `--output-fields=fields` or `-f` flags. Example:
 
 ```
-$ zmap -p 80 -f "response,saddr,daddr,sport,seq,ack,in_cooldown,is_repeat,timestamp-str" -o output.csv
+$ zmap -p 80 -f "saddr,daddr,sport,seq,ack,cooldown,repeat,timestamp_str" -o output.csv
 ```
 
 ## Filtering Output
