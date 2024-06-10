@@ -10,7 +10,7 @@ We'll cover:
 - Further Resources
 
 ## Installation
-ZMap is available through many common package managers, or you can compile from source. Full instructions are available [here](https://github.com/zmap/zmap/blob/main/INSTALL.md). To check that you've installed everything correctly, run with `zmap --version`. We recommend using version 4.1.0-RC2 currently.
+ZMap is available through many common package managers, or you can compile from source. Full instructions are available [here](https://github.com/zmap/zmap/blob/main/INSTALL.md). To check that you've installed everything correctly, run with `zmap --version`. We recommend using version 4.1.1 currently.
 
 ## ⚠️ Warning on Scanning Rate
 
