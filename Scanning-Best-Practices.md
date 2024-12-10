@@ -34,7 +34,7 @@ can improve the security of the systems you have scanned.
 Responsibly disclose security problems you uncover and
 consider notifying vulnerable system owners
 
-For more information, more information on how we think about best practices, see [Ten Years of ZMap](https://zakird.com/papers/zmap-retrospective.pdf) Section 6. To cite our best practices, please cite:
+For more information on how we think about best practices, see [Ten Years of ZMap](https://zakird.com/papers/zmap-retrospective.pdf) Section 6. To reference our best practices, please cite:
 
 ```
 @inproceedings{durumeric2024ten,
