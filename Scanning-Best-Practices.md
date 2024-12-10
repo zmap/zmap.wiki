@@ -1,11 +1,37 @@
-We offer these suggestions for researchers conducting Internet-wide scans as guidelines for good Internet citizenship.
+We offer the following,
+updated set of best practices as a recommended starting point when
+conducting active measurements:
 
-* Coordinate closely with local network administrators to reduce risks and handle inquiries
-* Verify that scans will not overwhelm the local network or upstream provider
-* Signal the benign nature of the scans in web pages and DNS entries of the source addresses
-* Clearly explain the purpose and scope of the scans in all communications
-* Provide a simple means of opting out and honor requests promptly
-* Conduct scans no larger or more frequent than is necessary for research objectives
-* Spread scan traffic over time or source addresses when feasible
+1. **Minimize Internet Impact.** While Internet scanning is a
+powerful research methodology, it can also affect systems
+and create work for operators. Consider whether existing
+open source datasets provide the data you need. If you do
+perform scans, conduct scans no larger or more frequent
+than necessary and at the minimum scan rate needed for
+your research objectives. Publish any scan data you collect.
 
-It should go without saying that scan researchers should refrain from exploiting vulnerabilities or accessing protected resources, and should comply with any special legal requirements in their jurisdictions.
+2. **Signal Intent.** When possible, publish reverse DNS entries,
+IP WHOIS records, and a website that describes the scans.
+Ensure that operators can easily contact the research team.
+
+3. **Provide An Opt-Out Mechanism.** Provide a simple mechanism for operators to request exclusion from future scans.
+Indicate the IP ranges you use for scanning so that operators
+can drop research traffic themselves.
+
+4. **Proactively Investigate Effects.** Run newly developed
+scanning code against your own systems to ensure that you
+understand how scans might affect devices and appear in
+logs. Start with small experiments before completing full
+scans in case your scanner causes unexpected problems.
+
+5. **Coordinate Locally**. Coordinate with your local IT and
+security teams to reduce the risk of overwhelming local
+networks, as well as to ensure that they know how to handle
+any inbound inquiries from operators.
+
+6. **Disclose Results.** When appropriate, consider how you
+can improve the security of the systems you have scanned.
+Responsibly disclose security problems you uncover and
+consider notifying vulnerable system owners
+
+For more information, more information on how we think about best practices, see [Ten Years of ZMap](https://zakird.com/papers/zmap-retrospective.pdf) Section 6. 
