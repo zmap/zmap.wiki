@@ -4,7 +4,7 @@ If you're new to ZMap or want a follow-along guide, check out the [[Getting Star
 
 By default, ZMap will perform a TCP SYN scan on the specified port at the maximum rate possible. A more conservative configuration that will scan 10,000 random addresses on port 80 at a maximum 10 Mbps can be run as follows:
 
-    $ zmap --bandwidth=10M --target-ports=80 --max-target=10000 --output-file=results.csv
+    $ zmap --bandwidth=10M --target-port=80 --max-target=10000 --output-file=results.csv
 
 Or more concisely:
 
