@@ -146,7 +146,7 @@ With a large enough target range, there's much less worry about overloading a ta
 
 #### **1 Thread Send Rate**
 ```shell
-sudo zmap -p 80 -o "output.csv" -B 1G --sender-threads=1 171.67.70.0/2
+sudo zmap -p 80 -o "output.csv" -B 1G --sender-threads=1 171.67.70.0/10
 ```
 
 ```shell
@@ -165,7 +165,7 @@ sudo zmap -p 80 -o "output.csv" -B 1G --sender-threads=1 171.67.70.0/2
 
 #### **4 Thread Send Rate**
 ```shell
-sudo zmap -p 80 -o "output.csv" -B 1G --sender-threads=4 171.67.70.0/2
+sudo zmap -p 80 -o "output.csv" -B 1G --sender-threads=4 171.67.70.0/10
 ```
 
 ```shell
@@ -227,7 +227,7 @@ In our lab environment, off-the-shelf Ubuntu VM's with 1 Gbit wired Ethernet cou
 ## Other Scans
 
 ### Get N Reachable Hosts
-In our earlier example (`sudo zmap -p 80 -o "output.csv" -B 1G --sender-threads=4 171.67.70.0/2`) we used a given subnet. However, perhaps you just want to get 10 reachable hosts across the IPv4 space. You can use `--max-results=10` or `-N 10`
+In our earlier example (`sudo zmap -p 80 -o "output.csv" -B 1G --sender-threads=4 171.67.70.0/10`) we used a given subnet. However, perhaps you just want to get 10 reachable hosts across the IPv4 space. You can use `--max-results=10` or `-N 10`
 
 ```shell
 sudo zmap -p 80 -B 100M -N 10
