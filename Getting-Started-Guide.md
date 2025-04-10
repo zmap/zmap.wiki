@@ -36,7 +36,7 @@ Not only is this about being a altruistic internet citizen, overloading a target
 3. Depriving other LAN users of internet bandwidth
 
 #1 and #2 will both lead to inaccurate scan results since there's no way to differentiate if no response to a scan is due to no host being present, a firewall blocking your IP, or a dropped packet en-route.
-More details available in the Increasing Scan Accuracy section.
+More details available in the [Increasing Scan Accuracy](https://github.com/zmap/zmap/wiki/Getting-Started-Guide#increasing-scan-accuracy) section.
 
 We've listed what we feel are sane bandwidth/probe throttling parameters in the given examples based on the size of the target scanned, but a good rule of thumb is to scan at the slowest rate your specific application requires. 
 
