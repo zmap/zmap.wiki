@@ -80,6 +80,9 @@ You should get some output similar to:
 Dec 05 22:29:12.352 [INFO] zmap: completed
 ```
 
+> [!NOTE]  
+> If you are running into permission errors, make sure that you are running with sudo.
+
 > **Troubleshooting**
 >
 > 	ZMap is pretty good about telling you about any issues it encounters. Some common ones include:
